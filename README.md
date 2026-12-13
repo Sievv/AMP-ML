@@ -109,8 +109,3 @@ run_all.py     runs all of it in order
 
 `results/software_and_citations.csv` records the version of every package
 used and the paper to cite for each.
-
-## Citation
-
-Roeub, S.; Kanthawong, S.; Srisongkram, T. Machine learning-guided design
-and optimization of an antimicrobial peptide. Manuscript under review.
