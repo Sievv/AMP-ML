@@ -1,0 +1,4 @@
+peptide,Length,Charge,Isoelectric_Point,Hydrophobicity,Flexibility,Hydrophobicity_Eisenberg,Flexibility_Vihinen
+parent (DEGKTIAIGKVLKLVPEKD),19.0,0.0,6.29,8.0,0.37,-0.03,1.02
+SST-01 (CKRAKTIAIAKVLKLVPRKKC),21.0,8.0,10.67,10.0,0.43,-0.21,1.0
+SST-01 - parent,2.0,8.0,4.39,2.0,0.06,-0.18,-0.02

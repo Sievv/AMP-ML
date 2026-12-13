@@ -1,0 +1,14 @@
+pathogen,evidence,tier,n,median_mic
+ecoli,confirmed,D no PubMed hit for this sequence,6,4.396
+ecoli,confirmed,unflagged,72,3.91
+ecoli,"database-derived, pending primary verification",A confirmed MIC source,1,13.817
+ecoli,"database-derived, pending primary verification","B source likely, range consistent",1,2.0
+ecoli,"database-derived, pending primary verification","C peptide identified, MIC source unproven",2,4.634
+ecoli,"database-derived, pending primary verification",D no PubMed hit for this sequence,16,2.28
+klebsiella,confirmed,D no PubMed hit for this sequence,4,3.112
+klebsiella,confirmed,unflagged,101,6.698
+klebsiella,"database-derived, pending primary verification","C peptide identified, MIC source unproven",3,0.317
+klebsiella,"database-derived, pending primary verification",D no PubMed hit for this sequence,5,0.824
+pseudomonas,confirmed,unflagged,76,3.755
+pseudomonas,"database-derived, pending primary verification","C peptide identified, MIC source unproven",2,1.672
+pseudomonas,"database-derived, pending primary verification",D no PubMed hit for this sequence,16,4.0

@@ -1,0 +1,6 @@
+set_a,set_b,n_a,n_b,shared_sequences
+klebsiella,ecoli,113,98,6
+klebsiella,pseudomonas,113,94,7
+ecoli,pseudomonas,98,94,12
+all three actives,intersection,281,281,1
+actives,inactive pool,281,363,0

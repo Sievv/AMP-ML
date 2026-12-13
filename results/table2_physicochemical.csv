@@ -1,0 +1,15 @@
+Feature,Parent peptide,SST-01,Change
+Sequence,DEGKTIAIGKVLKLVPEKD,CKRAKTIAIAKVLKLVPRKKC,
+Length (residues),19,21,+2
+Net charge at pH 7 (K+R+H-D-E),0,8,+8
+Isoelectric point (ProtParam),6.29,10.67,+4.38
+"Average mass, free acid, reduced, theoretical (Da)",2053.4,2368.05,+314.65
+"Average mass, observed by ESI-MS (Da)",2053.78,2368.54,+314.76
+Cysteine residues,0,2,+2
+"Hydrophobic residues, fraction in AVILMFWP",0.421,0.476,+0.055
+"Mean hydrophobicity, Eisenberg scale",-0.031,-0.215,-0.184
+"Flexible residues, fraction in AFILMVWY",0.368,0.429,+0.061
+"Mean flexibility, Vihinen scale",1.022,1.001,-0.021
+"Helix-favouring residues, count in AFILMVWY",7,9,+2
+"Sheet-favouring residues, count in FWY",0,0,+0
+"Turn-favouring residues, count in GP",3,1,-2

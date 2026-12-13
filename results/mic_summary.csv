@@ -1,0 +1,4 @@
+pathogen,n_active,n_with_mic,min,q1,median,q3,max,n_at_or_below_1,n_at_or_below_10,n_above_25,n_reported_in_molar
+klebsiella,113,113,0.08,2.693,6.269,9.231,25.0,11,90,0,79
+ecoli,98,98,0.02,1.394,3.755,5.965,20.623,21,88,0,61
+pseudomonas,94,94,0.304,2.526,4.0,7.278,23.612,5,79,0,69

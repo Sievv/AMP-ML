@@ -1,0 +1,5 @@
+role,sequence,length,parent_template,RF_mean,RF_klebsiella,RF_ecoli,RF_pseudomonas,passes_all_three,passes_synthesis_filters,source
+"predicted active, strongest",CKLWLRKIAKKFRRRGC,17,DLELQKIAEKFSQRG,0.919,0.908,0.9,0.95,True,True,design_candidates.csv
+"predicted active, mid range",CRAVAGGMRAAALRRAAAAKRC,22,QPVAGGMQPPPLQRAPPPMRSKNPGPSQGKSM,0.65,0.68,0.69,0.58,True,True,design_candidates.csv
+"borderline, near the 0.5 cut-off",CLRAKALLAICIQHRMKHLVAC,22,LEADGLLAICIQHEMDHLVGKLFMDYLSPLKQQRIRQKVEKLDRLKARA,0.45,0.426,0.47,0.455,False,True,design_candidates_sst01_rules.csv
+"predicted inactive, negative control",CKAVPTSTVYAQILFRRNQLC,21,KGVPTSTVYAQILFEENQL,0.078,0.09,0.115,0.03,False,True,design_candidates_sst01_rules.csv

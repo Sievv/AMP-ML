@@ -1,0 +1,13 @@
+# The versions pinned in the published repository, which reproduce the
+# original results/. They do not cover the scripts added in the revision,
+# which need scipy and umap-learn: use requirements-lock.txt for those.
+# seaborn was pinned here but imported by nothing, and has been dropped.
+pandas==2.2.2
+numpy==2.0.2
+scikit-learn==1.6.1
+xgboost==3.2.0
+matplotlib==3.10.0
+shap==0.45.1
+biopython==1.83
+joblib==1.5.3
+python-docx==1.2.0

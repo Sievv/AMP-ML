@@ -1,0 +1,16 @@
+pathogen,model,best_params,best_cv_f1
+klebsiella,random_forest,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 500}",0.9182
+klebsiella,svm,"{'clf__C': 10, 'clf__kernel': 'rbf'}",0.9348
+klebsiella,adaboost,{'n_estimators': 200},0.8518
+klebsiella,gradient_boosting,{'n_estimators': 200},0.9046
+klebsiella,xgboost,"{'max_depth': 3, 'n_estimators': 100}",0.9005
+ecoli,random_forest,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 200}",0.8896
+ecoli,svm,"{'clf__C': 1, 'clf__kernel': 'rbf'}",0.873
+ecoli,adaboost,{'n_estimators': 200},0.844
+ecoli,gradient_boosting,{'n_estimators': 200},0.8683
+ecoli,xgboost,"{'max_depth': 3, 'n_estimators': 100}",0.8829
+pseudomonas,random_forest,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 200}",0.9289
+pseudomonas,svm,"{'clf__C': 10, 'clf__kernel': 'rbf'}",0.9088
+pseudomonas,adaboost,{'n_estimators': 50},0.9019
+pseudomonas,gradient_boosting,{'n_estimators': 200},0.885
+pseudomonas,xgboost,"{'max_depth': 6, 'n_estimators': 100}",0.8898

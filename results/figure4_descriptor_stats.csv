@@ -1,0 +1,40 @@
+pathogen,descriptor,inactive_median,active_median,spearman_rho,p_value,q_value_bh
+klebsiella,Peptide length (aa),28.0,24.0,-0.1202,8.641e-03,2.247e-02
+klebsiella,Hydrophobic residues (count),10.0,11.0,0.0202,6.599e-01,6.801e-01
+klebsiella,Flexible residues (fraction),0.35714285714285715,0.4,0.2271,5.543e-07,2.402e-06
+klebsiella,Isoelectric point (pI),7.921762275695801,10.699318122863769,0.5571,3.660e-40,2.379e-39
+klebsiella,Molecular weight (Da),3132.3981000000003,2633.3628,-0.0979,3.279e-02,7.104e-02
+klebsiella,Net charge,1.0,6.0,0.5925,1.881e-46,2.445e-45
+klebsiella,Helix-favouring residues (count),9.0,10.0,0.049,2.858e-01,3.715e-01
+klebsiella,Sheet-favouring residues (count),2.0,2.0,0.0426,3.542e-01,4.186e-01
+klebsiella,Turn-favouring residues (count),3.0,3.0,-0.0189,6.801e-01,6.801e-01
+klebsiella,Cysteine pairs (count),0.0,0.0,0.0524,2.535e-01,3.662e-01
+klebsiella,Number of cysteines,0.0,0.0,-0.0715,1.194e-01,1.940e-01
+klebsiella,Hydrophobicity (Eisenberg scale),-0.054137931034482736,-0.12838709677419352,-0.0919,4.516e-02,8.387e-02
+klebsiella,Flexibility (Vihinen scale),1.00562,0.9986571428571429,-0.208,4.754e-06,1.545e-05
+ecoli,Peptide length (aa),28.0,20.0,-0.1452,1.773e-03,4.610e-03
+ecoli,Hydrophobic residues (count),10.0,10.0,-0.0252,5.897e-01,7.421e-01
+ecoli,Flexible residues (fraction),0.35714285714285715,0.435340022296544,0.2376,2.444e-07,1.059e-06
+ecoli,Isoelectric point (pI),7.921762275695801,10.832251930236817,0.5374,7.371e-36,4.791e-35
+ecoli,Molecular weight (Da),3132.3981000000003,2369.88065,-0.1238,7.796e-03,1.689e-02
+ecoli,Net charge,1.0,6.0,0.5784,1.607e-42,2.089e-41
+ecoli,Helix-favouring residues (count),9.0,9.0,-0.0004,9.932e-01,9.932e-01
+ecoli,Sheet-favouring residues (count),2.0,2.0,0.1117,1.640e-02,2.665e-02
+ecoli,Turn-favouring residues (count),3.0,3.0,-0.0088,8.507e-01,9.216e-01
+ecoli,Cysteine pairs (count),0.0,0.0,0.0226,6.279e-01,7.421e-01
+ecoli,Number of cysteines,0.0,0.0,-0.119,1.052e-02,1.954e-02
+ecoli,Hydrophobicity (Eisenberg scale),-0.054137931034482736,-0.07473602484472049,-0.0634,1.744e-01,2.519e-01
+ecoli,Flexibility (Vihinen scale),1.00562,1.001294117647059,-0.159,6.095e-04,1.981e-03
+pseudomonas,Peptide length (aa),28.0,18.0,-0.2361,3.291e-07,1.070e-06
+pseudomonas,Hydrophobic residues (count),10.0,8.0,-0.1144,1.442e-02,2.343e-02
+pseudomonas,Flexible residues (fraction),0.35714285714285715,0.4666666666666667,0.318,3.402e-12,1.474e-11
+pseudomonas,Isoelectric point (pI),7.921762275695801,10.778420829772951,0.5328,7.088e-35,4.607e-34
+pseudomonas,Molecular weight (Da),3132.3981000000003,2147.6478,-0.203,1.228e-05,2.661e-05
+pseudomonas,Net charge,1.0,6.0,0.5872,1.055e-43,1.372e-42
+pseudomonas,Helix-favouring residues (count),9.0,8.0,-0.0556,2.353e-01,2.549e-01
+pseudomonas,Sheet-favouring residues (count),2.0,2.0,0.1032,2.744e-02,3.964e-02
+pseudomonas,Turn-favouring residues (count),3.0,2.0,-0.2301,6.625e-07,1.722e-06
+pseudomonas,Cysteine pairs (count),0.0,0.0,0.042,3.699e-01,3.699e-01
+pseudomonas,Number of cysteines,0.0,0.0,-0.0759,1.054e-01,1.246e-01
+pseudomonas,Hydrophobicity (Eisenberg scale),-0.054137931034482736,-0.08416666666666664,-0.08,8.759e-02,1.139e-01
+pseudomonas,Flexibility (Vihinen scale),1.00562,1.001294117647059,-0.1442,1.996e-03,3.707e-03

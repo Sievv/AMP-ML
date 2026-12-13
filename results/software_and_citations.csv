@@ -1,0 +1,14 @@
+component,version,used_for,citation
+Python,3.13.2,All analysis,python.org
+numpy,2.5.3,Array arithmetic throughout,"Harris et al. 2020, Nature 585:357. doi:10.1038/s41586-020-2649-2"
+pandas,3.0.5,Tables and result files,"McKinney 2010, Proc. 9th Python in Science Conf. doi:10.25080/Majora-92bf1922-00a"
+sklearn,1.9.1,"Random forest, SVM, AdaBoost, gradient boosting, grid search, metrics","Pedregosa et al. 2011, JMLR 12:2825"
+xgboost,3.4.1,Gradient-boosted trees,"Chen and Guestrin 2016, KDD '16, 785. doi:10.1145/2939672.2939785"
+shap,0.54.1,"Feature attribution for the random forest, via shap.TreeExplainer","Lundberg and Lee 2017, Adv. Neural Inf. Process. Syst. 30:4765 for the SHAP framework (cite this, not the arXiv preprint), together with Lundberg, Erion, Chen, DeGrave, Prutkin, Nair, Katz, Himmelfarb, Bansal and Lee 2020, Nat. Mach. Intell. 2:56-67. doi:10.1038/s42256-019-0138-9, which is the TreeExplainer algorithm this code actually calls and the citation the shap documentation asks for when tree models are explained (PMID 32607472)"
+Bio,1.88,"Sequence handling, molecular weight, isoelectric point, and the Eisenberg and Vihinen scales","Cock et al. 2009, Bioinformatics 25:1422. doi:10.1093/bioinformatics/btp163"
+umap,0.6.0,Projection of the descriptor space in Figure 3,"McInnes, Healy, Saul and Grossberger 2018, J. Open Source Softw. 3(29):861. doi:10.21105/joss.00861 for the umap-learn package, and McInnes, Healy and Melville 2018, arXiv:1802.03426 for the method. These are two different papers with different author lists; the single combined entry given in the first version of this file was wrong and should not be reused"
+scipy,1.18.1,"Spearman correlation, Mann-Whitney tests","Virtanen et al. 2020, Nat. Methods 17:261. doi:10.1038/s41592-019-0686-2"
+matplotlib,3.11.2,All figures,"Hunter 2007, Comput. Sci. Eng. 9:90. doi:10.1109/MCSE.2007.55"
+Eisenberg normalized consensus hydrophobicity scale,,Descriptor Hydrophobicity_Eisenberg,"Eisenberg, Schwarz, Komaromy and Wall 1984, J. Mol. Biol. 179:125. doi:10.1016/0022-2836(84)90309-7 (the paper Biopython's ProtParamData attributes the scale to; the Faraday Symp. Chem. Soc. 17:109 paper is a different one and should not be cited here)"
+Vihinen flexibility scale,,Descriptor Flexibility_Vihinen,"Vihinen, Torkkila and Riikonen 1994, Proteins 19:141. doi:10.1002/prot.340190207"
+"Identity clustering, CD-HIT convention",,make_split.py clusters by pairwise identity over the shorter sequence. This is NOT CD-HIT; cite CD-HIT only if CD-HIT is run,"Fu, Niu, Zhu, Wu and Li 2012, Bioinformatics 28:3150. doi:10.1093/bioinformatics/bts565"

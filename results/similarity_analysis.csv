@@ -1,0 +1,4 @@
+pathogen,n_train,n_test,median_max_identity,max_identity,independent_at_70pc,independent_at_80pc,independent_at_90pc
+klebsiella,381,95,0.15,0.625,100.0,100.0,100.0
+ecoli,369,92,0.1371,0.6071,100.0,100.0,100.0
+pseudomonas,366,91,0.1379,0.6406,100.0,100.0,100.0

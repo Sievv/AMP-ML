@@ -1,0 +1,6 @@
+No,Length,Net charge,Hydrophobic fraction,Isoelectric point,Proline count,Lowest probability,Passes every filter,Filters failed
+P1,21,8,0.476,10.67,1,0.68,yes,none
+P2,27,8,0.444,10.15,0,0.52,yes,none
+P3,33,8,0.545,10.64,0,0.15,no,hydrophobic fraction 0.30-0.50; probability above 0.5 for all three
+P4,11,4,0.273,9.5,0,0.24,no,hydrophobic fraction 0.30-0.50; probability above 0.5 for all three
+P5,31,4,0.677,9.7,1,0.26,no,hydrophobic fraction 0.30-0.50; probability above 0.5 for all three

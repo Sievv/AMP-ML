@@ -1,0 +1,4 @@
+pathogen,train_inactive,train_active,test_inactive,test_active,train_total,test_total,inactive_pool_shared
+klebsiella,286,95,77,18,381,95,363
+ecoli,290,79,73,19,369,92,363
+pseudomonas,286,80,77,14,366,91,363

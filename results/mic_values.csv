@@ -1,0 +1,306 @@
+ID,Sequence,MIC_ugml,Endpoint,Evidence_status,Source_database,Strain,Medium,Assay_additive,Value_as_reported,Reference_PMID,PMID_verification_tier,Split_in_workbook,pathogen
+KP-089,RVKRVWPLVIRTVIAGYNLYRAIKKK,1.257,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,TSB,,0.40 µM,16326712;27328070,,train,klebsiella
+KP-007,GLFKKLRRKIKKGFKKIFKRLPPIGVGVSIPLAGKR,5.2,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 33495,CAMHB,,5.2 µg/ml,28089718,,train,klebsiella
+KP-046,SWLSKTYKKLENSAKKRIAEGIAIALRGGPR,2.582,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,0.5-1 µM,35470073,,train,klebsiella
+KP-077,RWKIFKKIEKMGRNIRDGIVKAGPAIEVLGSAKAI,7.671,MIC,confirmed,DBAASP,Klebsiella pneumoniae,LBA,,1.97 µM,16316454;23500722,,train,klebsiella
+KP-013,INLKILARLAKKIL,4.818,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,3 µM,27423268,,train,klebsiella
+KP-051,GLLSVLKGVLKTTGKHIFKNVGGSLLDQAKCKISGQC,23.056,MIC,confirmed,DBAASP,Klebsiella pneumoniae KK3 9904,MHB,,6 µM,15003829,,train,klebsiella
+KP-079,IARRALKASLRARHTIPQCKKFGRR,8.801,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,2-4 µM,29718248,,train,klebsiella
+KP-074,RWKIFKKIEKVGRNVRDGIIKAGPAVAVVGQAATVVKG,2.03,MIC,confirmed,DBAASP,Klebsiella pneumoniae,TSB,,0.5 µM,20213310,,train,klebsiella
+KP-053,FFPIVAGVAAKVLKKIFCTISKKC,20.899,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,MHB,,8 µM,39345903,,train,klebsiella
+KP-014,GSKKPVPIIYCNRRTGKCQRM,1.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae XJ75297,MHB,,1 µg/ml,16316454;27161645;27331141;31388008;34915021;37224246;857774,,train,klebsiella
+KP-107,GLFKKLWRKIKKGFKKIF,16.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,16 µg/ml,38587584,,train,klebsiella
+KP-042,GSKRWRKFEKRVKKIFEETKEALPVIQGVATIVGAVGR,6.25,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC BAA-170513,MHB,,6.25 µg/ml,34391826,,train,klebsiella
+KP-092,RLKELITTGGQKIGEKIRRIGQRIKDFFKNLQPREEKS,5.009,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,TSA,,1.11 µM,17462733,,train,klebsiella
+KP-119,VFQFLGKIIHHVGNFVHGFSHVF,0.8,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,,,,0.3 µM (median of 2 record(s)),,"C peptide identified, MIC source unproven",train,klebsiella
+KP-021,WGIRRILKYGKRS,4.185,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,2.5 µM,24002100;24957834,,train,klebsiella
+KP-001,KFKKLFKKLSPVIGKEFKRIVERIKRFLR,9.084,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,2.5 µM,29910626,,train,klebsiella
+KP-081,IARRALKKALRARHTIPQCKKFGRR,8.923999999999998,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,2-4 µM,29718248,,train,klebsiella
+KP-031,FIGTLIPLALGALTKLFK,7.662,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,4 µM,32967114,,train,klebsiella
+KP-090,ILPWKWPWWPWRR,3.813,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,LBB,,2 µM,25935286;26046345;31485742,,train,klebsiella
+KP-059,KWCIRVCRNGVCYRRCR,8.686999999999998,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,4 µM,35323465,,train,klebsiella
+KP-113,PKILNKILGKILRLAAAFK,3.162,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,1.5 µM,30463701,,train,klebsiella
+KP-100,TRSRWRRFIRGAGRFARRYGWRIA,1.18,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1.18 µg/ml,28630199,,train,klebsiella
+KP-015,RRRWWWWV,15.955,MIC,confirmed,DBAASP,Klebsiella pneumoniae,TSB,,8-16 µM,32723829,,train,klebsiella
+KP-036,ALWKTLLKKVGKVAGKAVLNAVTNMANQNEQ,2.671,MIC,confirmed,DBAASP,Klebsiella pneumoniae CIP 52.211,MHB,,0.8 µM,38250663,,train,klebsiella
+KP-075,GRLKKLGKKIEGAGKRVFKAAEKALPVVAGVKALG,6.281,MIC,confirmed,DBAASP,Klebsiella pneumoniae,LBB,,1-2.5 µM,10672074,,train,klebsiella
+KP-118,TNYGNGVGVPDAIMAGIIKLIFIFNIRQGYNFGKKAT,0.4749999999999999,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,,,,0.119 µM (median of 2 record(s)),,D no PubMed hit for this sequence,train,klebsiella
+KP-116,KWCFRVCYRGICYRRCR,0.25,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 13883;ATCC 700603;BAA 2146,,,0.11 µM (median of 3 record(s)),,"C peptide identified, MIC source unproven",train,klebsiella
+KP-025,RRIRRPRLPRPRVPRPRIPPRIPRPVLPPPRVPFPRFPR,9.636,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,2 µM,,D no PubMed hit for this sequence,train,klebsiella
+KP-050,HGVSGHGQHGTHG,8.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,8 µg/ml,25636224,,train,klebsiella
+KP-114,IDWKKVDWKKVSKKTCKVMLKACKFLG,0.08,MIC,"database-derived, pending primary verification",APD via GRAMPA,ATCC 700603,,,0.025 µM (median of 2 record(s)),,D no PubMed hit for this sequence,train,klebsiella
+KP-087,KIAKGALKALKIAKVALKAL,4.095,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,2 µM,29553266,,train,klebsiella
+KP-018,GIHKILKYGKPS,6.698,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,5 µM,24002100,,train,klebsiella
+KP-035,ALWKTLLKKVGKVAGKAVLNAVTNMANQN,2.465,MIC,confirmed,DBAASP,Klebsiella pneumoniae CIP 52.211,MHB,,0.8 µM,38250663,,train,klebsiella
+KP-112,WRIRRRWPRLPRPRWR,4.688,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,2 µM,32787108,,train,klebsiella
+KP-012,INLKALAALAKKIL,18.487,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13833,BHIB,,12.5 µM,12354111;31411881;8555423,,train,klebsiella
+KP-038,HGVSGHGQHGVHG,16.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,16 µg/ml,25636224,,train,klebsiella
+KP-069,WFGKLYRGITSVVKKVKGLLSG,3.168,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1.3 µM,,D no PubMed hit for this sequence,train,klebsiella
+KP-073,KRRWPWWPWRLI,4.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,4 µg/ml,28756544,,train,klebsiella
+KP-033,ALWKSLLKNVGKAAGKAALNAVTDMVNQ,11.646,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,MHB,,4 µM,30258724,,train,klebsiella
+KP-048,SWLSKTAKKLENSAKKRIAEGIAIAIQGGPR,2.492,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,0.5-1 µM,35470073,,train,klebsiella
+KP-008,KIKKGFKKIFKRLPPIGVGVSIPLAGKR,5.6,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 33495,CAMHB,,5.6 µg/ml,28089718,,train,klebsiella
+KP-061,RVCIRVCYRGVCYRRCW,8.766999999999998,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,4 µM,35323465,,train,klebsiella
+KP-072,KRVNWRKVGLGASYVMSWLG,9.231000000000002,MIC,confirmed,DBAASP,Klebsiella pneumoniae KPLN649,MHB,,4 µM,36421248,,train,klebsiella
+KP-045,GWLSKTWKKLENSAKKRIAEGIAIAIRGGPR,1.718,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,0.5 µM,35470073,,train,klebsiella
+KP-041,GSKRWRKFEKRVKKIFEETKEALPVVQGVVGVATAVGRK,3.125,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC BAA-170513,MHB,,3.125 µg/ml,34391826,,train,klebsiella
+KP-019,GIHRILKYGKPS,4.103,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,3 µM,24002100,,train,klebsiella
+KP-109,KRFKKFFKKIKKSVKKRVKKLFKKPRVIPISIPF,2.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,2 µg/ml,38882682,,train,klebsiella
+KP-040,LLKELWTKMKGAGKAVLGKIKGLL,9.736,MIC,confirmed,APD3 AP00383,,,,,11279030,,train,klebsiella
+KP-062,GFCWRVCASRNGLRVCYRRCN,1.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,5% surfactant,1 µg/ml,32576824,,train,klebsiella
+KP-010,KKCKFLCKVKKKLKSVGLQISMGI,4.686,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43863,MHB,,1.73 µM,39183339,,train,klebsiella
+KP-049,SWLSKTWKKLENSGKKRIAEGIAIALKGGAR,2.549,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,0.5-1 µM,35470073,,train,klebsiella
+KP-076,GRLKKLGKKIEGAGKRVFKAAEKALPVVAGVKAL,6.18,MIC,confirmed,DBAASP,Klebsiella pneumoniae,LBB,,1-2.5 µM,10672074,,train,klebsiella
+KP-094,KRFHSVGSLIQRLQQMIRDLSEATRHGIRKITRPKLLLAS,9.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,9 µg/ml,11181349,,train,klebsiella
+KP-032,ALWKDLLKNVGKAAGKAVLNKVTDMVNQ,24.197,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,MHB,,8 µM,30258724,,train,klebsiella
+KP-022,GIRRILRYGRRS,7.509,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,5 µM,24002100,,train,klebsiella
+KP-099,RVKRFWPLVPVAINTVAAGINLYKAIRRK,7.21,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,7.21±0.002 µg/ml,27328070,,train,klebsiella
+KP-104,KRVNWRKVGRNTALGASYVLSFLG,2.693,MIC,confirmed,DBAASP,Klebsiella pneumoniae KPLN649,MHB,,1 µM,36421248,,train,klebsiella
+KP-030,FLGAILKIGHALAKTVLPMVTNAFKPKQ,24.062,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,8 µM,32443921,,train,klebsiella
+KP-011,FKCRRWQWRMKKLGAPSITCVRRAF,9.377,MIC,confirmed,APD3 AP00026,,,,,22439858,,train,klebsiella
+KP-093,KRFGRLAKSFLRMRILLPRRKILLAS,2.5,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,2-3 µg/ml,11181349;24279745,,train,klebsiella
+KP-055,RRIRPRPPRLPRPRPR,8.306,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,4 µM,15572192;32787108;34360723,,train,klebsiella
+KP-016,GIHDILKYGKPS,13.266,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,10 µM,24002100,,train,klebsiella
+KP-088,KIAKGALKALKIAKGALKAL,6.017,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,2-4 µM,29553266,,train,klebsiella
+KP-029,GLFDVIKKVASVIGGL,16.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,16 µg/ml,27226784;28756544;31336137;31448597,,train,klebsiella
+KP-006,QKKIRVRLSA,10.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,4-16 µg/ml,15980334,,train,klebsiella
+KP-020,GIHDILKYGKRS,13.856,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,10 µM,24002100,,train,klebsiella
+KP-044,SPRVCIRVCRNGVCYRRCWG,7.152,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,NaCl,2-4 µM,33291782,,train,klebsiella
+KP-102,LNPLIKAGIFILKHRRPIGRGIEITGRGIKKFFSK,11.928,MIC,confirmed,DBAASP,Klebsiella pneumoniae KCTC 1726,MHB,,3.0 µM,35892379,,train,klebsiella
+KP-009,GLFKKLRRKIKKGFKKIFKRL,5.2,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 33495,CAMHB,,5.2 µg/ml,28089718;38587584,,train,klebsiella
+KP-082,IARRALKKAKRARHTIPQCKKFGRR,2.99,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1 µM,29718248,,train,klebsiella
+KP-106,NCNFLCKVKQRLRSVSSTSHIGMAIPRPRG,25.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,LBB,,25 µg/ml,36378028,,train,klebsiella
+KP-098,KRFKKFFKKLKNSVKKRVKKFFRKPRVIGVTFPF,8.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,8 µg/ml,25100358,,train,klebsiella
+KP-060,RVCFRVCRNGVCYRRCW,4.353,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,2 µM,35323465,,train,klebsiella
+KP-056,KRFKKFFKKLKNSVKKRAKKFFKKPRVIGVSIPF,8.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,8 µg/ml,25100358,,train,klebsiella
+KP-085,GFKRIVQRIKDFLRNLV,6.515,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,TSB,,3.1 µM,28450045;34959645;38922067,,train,klebsiella
+KP-052,GLMSVLKGVLKTAGKHIFKNVGGSLLDQAKCKITGQC,23.068,MIC,confirmed,DBAASP,Klebsiella pneumoniae KK3 9904,MHB,,6 µM,15003829,,train,klebsiella
+KP-086,KIAKVALKALKIAKVALKAL,6.269,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,3 µM,27889303;28426232,,train,klebsiella
+KP-068,WFGHLYRGITKVVKHVHGLLKG,3.055,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1.2 µM,,D no PubMed hit for this sequence,train,klebsiella
+KP-117,RRLFRRILRWL,0.317,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 13883;ATCC 700603,,,0.2 µM (median of 2 record(s)),,"C peptide identified, MIC source unproven",train,klebsiella
+KP-097,KRFWPLVPVAINTVAAGINLYKAIRRK,3.096,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,1 µM,17229147,,train,klebsiella
+KP-047,SWLSKTWKKLENSGKKRIAEGIAIALKGGLR,0.86,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,0.25 µM,35470073,,train,klebsiella
+KP-064,ILRWPWWPWRRK,8.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,,8 µg/ml,19055425;20736034;28756544,,train,klebsiella
+KP-054,RRIRPRPPRLPRPRPRPLPFPRPGPRPIPRPLPFP,2.629,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,0.25-1 µM,15572192;29882774;33036159,,train,klebsiella
+KP-105,KRVNWAKVGRTALKLLPYIFG,1.215,MIC,confirmed,DBAASP,Klebsiella pneumoniae KPLN649,MHB,,0.5 µM,36421248,,train,klebsiella
+KP-063,GFCWNVCVRRNGVRVCHRRCN,0.25,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,50% human serum,0.25 µg/ml,32576824,,train,klebsiella
+KP-084,GLWSKIKNVAAAAGKAALGAL,16.075,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,MHB,,8 µM,34943741,,train,klebsiella
+KP-037,ALWKDMLKGIGKLAGKAALGAVKTLV,2.653,MIC,confirmed,APD3 AP04839,,,,,39255747,,train,klebsiella
+KP-151,GLLSGILGAGKKIVCGLSGLC,7.071,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 700603;ATCC700603;IS 59;IS59,,,3.609 µM (median of 4 record(s)),,D no PubMed hit for this sequence,train,klebsiella
+KP-065,KKKKKKFLPFLASLALKIL,8.856,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,LYM,,4 µM,39138237,,train,klebsiella
+KP-070,WFGKLYRGITKVVKKVKGLLKG,1.511,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,0.6 µM,,D no PubMed hit for this sequence,train,klebsiella
+KP-103,ILGPALRIGGRIAGRIAGKLIGDAINRHRERNRQRRG,13.084,MIC,confirmed,DBAASP,Klebsiella pneumoniae KCTC 1726,MHB,,3.2 µM,35892379,,test,klebsiella
+KP-043,RSKKWRKIEKRVKKIFEKTKEALPVIQGVATIVGAVGR,3.125,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC BAA-170513,MHB,,3.125 µg/ml,34391826,,test,klebsiella
+KP-034,GLWSKIKDAAKTAGKAALGFVNEMV,20.841,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 43816,MHB,,8 µM,31635388,,test,klebsiella
+KP-108,GRFSRLRKRIRKVWRKIGPIAGPIIGHFG,8.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,MHB,,8 µg/ml,38882682,,test,klebsiella
+KP-003,GFCWYVCARRNGARVCYRRCN,0.125,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,5% surfactant,0.125 µg/ml,32576824;35523364;36005520,,test,klebsiella
+KP-058,RVCIRVCRNGVCYRRCW,4.285,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,2 µM,35323465,,test,klebsiella
+KP-024,GIHDILKYGAPS,12.695,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,10 µM,24957834,,test,klebsiella
+KP-004,GFCWYVCYRNGVRVCYRRCN,2.0,MIC,confirmed,APD3 AP03026,,,,,32576824,,test,klebsiella
+KP-026,GIGTKILGGVKTALKGALKELASTYAN,9.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae,LBB,,9 µg/ml,11835991,,test,klebsiella
+KP-096,LVQRGRFGRFLKKVRRFIPKVIIAAQIGSRFG,7.06,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1.3-2.5 µM,21375690,,test,klebsiella
+KP-110,WKLFKKILKVL,4.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,CAMHB,,4 µg/ml,24323118;30145712,,test,klebsiella
+KP-083,IARRALKKAKRAAHTIPQCKKFGRR,2.905,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,1 µM,29718248,,test,klebsiella
+KP-095,RFRLPFRRPPIRIHPPPFYPPFRRFL,10.466,MIC,confirmed,DBAASP,Klebsiella pneumoniae ESBL 344/17,MHB,,3.1 µM,33194795;36678918,,test,klebsiella
+KP-091,GLLRKGGEKIGEKLKKIGQKIKNFFQKLVPQPEQ,14.0,MIC,confirmed,DBAASP,Klebsiella pneumoniae DSM 681,TSB,,12-16 µg/ml,27285299,,test,klebsiella
+KP-120,RGLRRLGRKIAHGVKKYGPTVLRIIRIA,0.824,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 13883,,,0.258 µM (median of 2 record(s)),,D no PubMed hit for this sequence,test,klebsiella
+KP-023,GIHDILKAGKPS,24.689,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,20 µM,24957834,,test,klebsiella
+KP-067,KRGFGKKLRKRLKKFRNSIKKRLKNFNVVIPIPLPG,2.01,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 13883,TSB,,0.47 µM,21912615;35474013,,test,klebsiella
+KP-080,IARRALKKSLRARHTIPQCKKFGRR,8.971999999999998,MIC,confirmed,DBAASP,Klebsiella pneumoniae,MHB,,2-4 µM,29718248,,test,klebsiella
+KP-161,LPRRNRWSKIWKKVVTVFS,16.0,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 700603;NCTC 13442;Q14,,,6.664 µM (median of 4 record(s)),,D no PubMed hit for this sequence,test,klebsiella
+KP-017,GIRDILKYGKPS,6.728,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 10031,CAMHB,,5 µM,24002100,,test,klebsiella
+KP-101,FRKKLKKLFKKLSPVIPLLKLG,5.189,MIC,confirmed,DBAASP,Klebsiella pneumoniae,CAMHB,,2 µM,31506312,,test,klebsiella
+KP-057,SPRVCIRVCRNGVCYRRCW,9.307,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,MHB,NaCl,4 µM,35323465,,test,klebsiella
+KP-111,KKLFKKILRYL,8.5,MIC,confirmed,DBAASP,Klebsiella pneumoniae ATCC 700603,CAMHB,,8.5 µg/ml,26574005,,test,klebsiella
+EC-080,LGIGLFMRRRHIVRKRTLRRLLQE,4.828,MIC,confirmed,DBAASP,Escherichia coli,MHB,,1.6 µM,38934543,,train,ecoli
+EC-055,GWWKRVFKPVERLGQRVRDAGIQGLEIAQQGANVLATVRGGPPQQG,4.0,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,4 µg/ml,38081402,,train,ecoli
+EC-110,GFFGKMKEYFKKFGASFKRRFANLKKRL,2.059,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,C600;DH1;DH5;MH1,,,0.6 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-027,KWKLFKKIGIGAVLKVLTTG,20.623,MIC,confirmed,DBAASP,Escherichia coli ATCC 33694,LBA,,6.25-12.5 µM,10424354,,train,ecoli
+EC-119,RWGKWFKKATHVGKHVGKAALTAYL,4.0,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,CGSC 4908;CGSC4908;DC2;UB1005,,,1.401 µM (median of 10 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-121,GWGSIFKHGRHAAKHIGHAAVNHYL,4.0,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,CGSC 4908;CGSC4908;DC2;UB1005,,,1.447 µM (median of 9 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-082,GIIKKIIKKIIKKIIKKI,4.236,MIC,confirmed,DBAASP,Escherichia coli DH5alpha,MHB,,2±0.5 µM,21955251;39141008,,train,ecoli
+EC-058,KRLKKIGKVLKWI,6.605,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,4 µM,37704689,,train,ecoli
+EC-017,GWGSFFKKAAHVGKHVGKAALTHYL,0.325,MIC,confirmed,DBAASP,Escherichia coli O157:H7 ATCC 43895,MHB,,0.12 µM,10898673;11168895;12620872;12878506;18586467;18779649;217418,,train,ecoli
+EC-001,RKKKMKKALQYIKLLKE,6.437,MIC,confirmed,DBAASP,Escherichia coli ATCC 43827,MHB,,3 µM,32521823,,train,ecoli
+EC-045,NPVSCVRNKGICVPIRCPGSMKQIGTCVGRAVKCCRKK,18.5,MIC,confirmed,DBAASP,Escherichia coli D31,TSB,,12-25 µg/ml,2023943,,train,ecoli
+EC-095,GWLKKIGKKIERVGQHTRDATIQGLGIAQQAANVAATAR,0.4159999999999999,MIC,confirmed,DBAASP,Escherichia coli D22,PBM,,0.1 µM,14744858,,train,ecoli
+EC-065,RWIKIWFQIRRWKWKK,11.72,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-1025,MHB,,11.72 µg/ml,39214978,,train,ecoli
+EC-040,GNRRPVYIPVPRPPYPRL,4.295,MIC,confirmed,DBAASP,Escherichia coli BL21,RPMI-1640,,2 µM,38953159,,train,ecoli
+EC-061,KRLKKIGKVLKWIPPIVGSI,4.63,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,2 µM,37704689,,train,ecoli
+EC-006,EPRWKGWKKIEKAVRRVRDGIIKAGPAVAVVGQVQGIAG,3.125,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,LBB,,3.125 µg/ml,36117157,,train,ecoli
+EC-036,GNNRPVYIPQPRPPHPRL,0.051,MIC,confirmed,DBAASP,Escherichia coli BW25113,MHB,,0.024±0.006 µM,20560644;22594381;2676519;31209863;33398076;38953159,,train,ecoli
+EC-020,GIGKFLHSAKKFGKAFVGEIMNS,4.934,MIC,confirmed,DBAASP,Escherichia coli KCTC 1682,MHB,,2.0 µM,10890923;12186559;14718539;19528287;21434868;2253768;2285390,,train,ecoli
+EC-099,TNYGNGVGVPDAIMAGIIKLIFIFNIRQGYNFGKKAT,0.19,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,HB 101;HB101;O157,,,0.047 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-093,KWKIFKKIEKVGRNIRNGIIKAGPAVAVLGEAKAL,2.977,MIC,confirmed,DBAASP,Escherichia coli DH5alpha,MHB,,0.78 µM,30065898,,train,ecoli
+EC-067,RQIKIWFQWRRWKWKK,5.86,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-1025,MHB,,5.86 µg/ml,39214978,,train,ecoli
+EC-090,KKKAAFLKLWAKLFKAL,6.211,MIC,confirmed,DBAASP,Escherichia coli K-12,MHB,,3.1 µM,31194548,,train,ecoli
+EC-086,RFGRFLRKIRRFIPK,0.5,MIC,confirmed,DBAASP,Escherichia coli ATCC 8739,LBB,NaCl,0.5 µg/ml,38812753,,train,ecoli
+EC-023,KWKLFKKIGIGAVLKVLTTGLPALIS,2.0,MIC,confirmed,DBAASP,Escherichia coli UB1005,MHB,,2 µg/ml,10085049,,train,ecoli
+EC-054,GWWKRVFKPVEKLGQRVRDAGIQGLEIAQQGANVLATARGGPPQQG,16.0,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,16 µg/ml,38081402,,train,ecoli
+EC-047,SCASRCKGHCRARRCGYYVSVLYRGRCYCKCLRC,2.787,MIC,confirmed,APD3 AP00333,,,,,,D no PubMed hit for this sequence,train,ecoli
+EC-016,LKKLKWLAHRLKGMLKKYLKPTAASS,2.499,MIC,confirmed,DBAASP,Escherichia coli,MHB,,0.83 µM,,D no PubMed hit for this sequence,train,ecoli
+EC-118,GRFRRLRKKTRKRLKKIGKVLKWIPPIVGSIPLG,3.997,MIC,"database-derived, pending primary verification",DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 25922;D21;D22;ML35,,,1.0 µM (median of 10 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-019,KKLFKKILKYL,0.995,MIC,confirmed,DBAASP,Escherichia coli CGSC 5167,MHB,,0.7±0.2 µM,23246973;26975251;33445476,,train,ecoli
+EC-083,ALGKFWEKIKSLF,2.443,MIC,confirmed,DBAASP,Escherichia coli SBS 363,PB,,1.56 µM,31642159;38911757,,train,ecoli
+EC-109,GWRTLLKKAEVKTVGKLALKHYL,2.0,MIC,"database-derived, pending primary verification",DBAASP;DRAMP via GRAMPA,CGSC 4908;DC2;UB1005,,,0.754 µM (median of 6 record(s)),12878506,"B source likely, range consistent",train,ecoli
+EC-044,GGAGHVPEYFVGIGTPISFYG,0.02,MIC,confirmed,DBAASP,Escherichia coli AB1133,LBA,,0.02 µg/ml,1429464;30057893;35250983,,train,ecoli
+EC-042,KNNAPVYIPRPRPPHPRL,0.5,MIC,confirmed,APD3 AP04119,,,,,23114765,,train,ecoli
+EC-117,GFFGNTWKKIKGKADKIMLKKAVKIMVKKEGISKEEAQAKVDAMSKKQIRLYLLKYYGKKALQKASEKL,3.953,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,C600;DH5;MH1,,,0.5 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-007,LHCIALRKK,12.0,MIC,confirmed,DBAASP,Escherichia coli,TSB,,8-16 µg/ml,20721297,,train,ecoli
+EC-063,LKKWLKKWTGKASQFFGLM,4.594,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,2 µM,36893465,,train,ecoli
+EC-087,PFKISIHL,2.5,MIC,confirmed,DBAASP,Escherichia coli CCT 1371,MHB,,2.5 µg/ml,15203237;32627752,,train,ecoli
+EC-049,FKCRRWQWRMKKLGAPSITCVRRAF,6.0,MIC,confirmed,DBAASP,Escherichia coli IID 861,PB,,6 µg/ml,10223949;21607695;23046754 ;24916114;28287494 ,,train,ecoli
+EC-024,KWKSFIKKLTTAVKKVLTTGLPALIS,2.0,MIC,confirmed,DBAASP,Escherichia coli O111:B4,LBB,,2 µg/ml,10085049,,train,ecoli
+EC-092,KWKLFKKIGAVLKVL,1.0,MIC,confirmed,DBAASP,Escherichia coli ATCC 23506,MHB,,1 µg/ml,17394119;18852279;25730460;27226784;28756544;31448597,,train,ecoli
+EC-048,GCASRCKAKCAGRRCKGWASASFRRRCYCKCFRC,1.358,MIC,confirmed,APD3 AP03471,,,,,10777596,,train,ecoli
+EC-009,PMKKKLAARILAKIVAPVW,16.0,MIC,confirmed,DBAASP,Escherichia coli ATCC 8739,MHB,,16 µg/ml,29928920;33265989,,train,ecoli
+EC-073,GKVWDWIKSTAKKLWN,4.0,MIC,confirmed,DBAASP,Escherichia coli LEC001,MHB,,4 µg/ml,38911757,,train,ecoli
+EC-041,KNNRPVYIPRPRPPHPRL,0.5,MIC,confirmed,APD3 AP04117,,,,,38260890,,train,ecoli
+EC-031,KWKLFKKIEKVGQGIGAVLKVLTTGL,3.6,MIC,confirmed,DBAASP,Escherichia coli,LBB,,3.6±0.23 µg/ml,25130460,,train,ecoli
+EC-103,GRFKRFRKKFKKLFKKLSPVIPLLHLG,1.321,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,ATCC 25922;ATCC25922;D21;KCTC 1682,,,0.402 µM (median of 10 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-039,GYNRPAYIPRPRPPHPRR,1.1,MIC,confirmed,DBAASP,Escherichia coli BL21,RPMI-1640,,0.5 µM,38953159,,train,ecoli
+EC-071,GWASKIGQTLGKIAKVGLKELIQPK,4.0,MIC,confirmed,DBAASP,Escherichia coli LEC001,MHB,,4 µg/ml,1717472;38911757,,train,ecoli
+EC-021,GIGKFLKKAKKFGKAFVKILKK,2.25,MIC,confirmed,DBAASP,Escherichia coli,MHB,,0.5-4 µg/ml,10103181;15917541;16122911;20385874;21741801;22491685 ;36922,,train,ecoli
+EC-038,GRNRPVYIPKPRPPHPRL,0.538,MIC,confirmed,DBAASP,Escherichia coli BL21,TSB,,0.25 µM,38953159,,train,ecoli
+EC-005,KWKRFFRGWL,5.691,MIC,confirmed,DBAASP,Escherichia coli E423-17,MHB,,4 µM,39377976,,train,ecoli
+EC-025,KWKSFIKKLTKKFLHSAKKF,0.5,MIC,confirmed,DBAASP,Escherichia coli ATCC 8099,LBB,,0.5 µg/ml,22518150,,train,ecoli
+EC-053,GWIKKWIKKWIKKW,7.521,MIC,confirmed,DBAASP,Escherichia coli ATCC 700926,MHB,,3.9 µM,,D no PubMed hit for this sequence,train,ecoli
+EC-015,RIKTATWRLALRWLKL,5.064,MIC,confirmed,DBAASP,Escherichia coli O157:H7 ATCC 35150,MHB,,2.5 µM,36563134,,train,ecoli
+EC-097,MAFKKLEKVGRNIRDGIIKAGPAVAVIGQATSIARPTGK,0.406,MIC,confirmed,DBAASP,Escherichia coli DH5alpha,LBB,,0.1 µM,22921836;26544076,,train,ecoli
+EC-008,GWLIRGAIHAGKAIHGLIHRRRH,4.0,MIC,confirmed,APD3 AP03250,,,,,37716532,,train,ecoli
+EC-108,GWKKWLRKGAKHLGQAAIK,2.0,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,CCARM 1229;CCARM 1238;CGSC 4908;CGSC4908,,,0.919 µM (median of 12 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-050,VGIGGGGGGGGGGSCGGQGGGCGGCSNGCSGGNGGSGGSGSH,0.189,MIC,confirmed,APD3 AP02350,,,,,24563033,,train,ecoli
+EC-132,GLLSGILGAGKKIVCGLSGLC,7.071,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 25922;ATCC25922;IS117;IS218,,,3.609 µM (median of 8 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-074,GIFSKLAPKKIKNLLISGLKG,6.941,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,3.12 µM,38848266,,train,ecoli
+EC-135,RKCNFLCKLKEKLRTVITSHIDKVLRPQG,7.668,MIC,"database-derived, pending primary verification",APD;DBAASP;YADAMP via GRAMPA,A852;A866;ATCC 25922;ATCC25922,,,2.239 µM (median of 6 record(s)),,"C peptide identified, MIC source unproven",train,ecoli
+EC-072,GLASFLGKALKAGLKIGSHLLGGAPQ,8.0,MIC,confirmed,DBAASP,Escherichia coli NCTC 12923,MHB,,8 µg/ml,38911757,,train,ecoli
+EC-060,NFFKRIRRAGKRIRKAIISA,6.005,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,2.5 µM,,D no PubMed hit for this sequence,train,ecoli
+EC-068,RWIKIQLQIRRWKNKK,3.91,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-1025,MHB,,3.91 µg/ml,39214978,,train,ecoli
+EC-084,WIRRIWRRIR,3.02,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,2 µM,36421263,,train,ecoli
+EC-064,LKKWLKKWTLKASQFFGLM,4.706,MIC,confirmed,DBAASP,Escherichia coli ATCC 25922,MHB,,2 µM,36893465,,train,ecoli
+EC-085,KWKKNWTKIIQGFLKGGIGTILNLKKK,2.514,MIC,confirmed,DBAASP,Escherichia coli,MHB,,0.80 µM,,D no PubMed hit for this sequence,train,ecoli
+EC-079,AVKRAVKRFKVHFRCKAAFC,9.464,MIC,confirmed,DBAASP,Escherichia coli ATCC 8739,TSB,,4 µM,38794259,,train,ecoli
+EC-113,FFPLIAGLAARFLPKIFCSITKRC,2.5,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 25922;ATCC25922;IS117;IS37,,,0.921 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-098,GWLKKIGKKIERVGQHTRDASIQAIGIAQQAANVAATARG,4.635,MIC,confirmed,DBAASP,Escherichia coli D31,LBB,,1.1 µM,25666157,,train,ecoli
+EC-057,FFKKVKKSVKKRLKKIFKKPMVI,2.0,MIC,confirmed,DBAASP,Escherichia coli TOP 10,MHB,,2 µg/ml,38004789,,train,ecoli
+EC-076,GNNRPGYIPPPRPPHPRL,1.018,MIC,confirmed,DBAASP,Escherichia coli BL21,TSB,,0.5 µM,38953159,,train,ecoli
+EC-066,RWIKIWFQIRRWKNKK,7.81,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-1025,MHB,,7.81 µg/ml,39214978,,train,ecoli
+EC-137,GFWGKLFKLGLHGIGLLHLHL,8.0,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,CGSC 4908;CGSC4908;DC2;UB1005,,,3.394 µM (median of 9 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-075,GNNRPVYIPKPRPPYPRK,4.299,MIC,confirmed,DBAASP,Escherichia coli BL21,RPMI-1640,,2 µM,38953159,,train,ecoli
+EC-046,GCASRCKAKCAGRRCKGWASASFRGRCYCKCFRC,14.181,MIC,confirmed,DBAASP,Escherichia coli D31,PBM,,2.5-5 µM,8702979,,train,ecoli
+EC-120,KWRQWQSKWRRTNPWFWIRR,4.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,AG1;ATCC 25922;DH5;JM109,,,1.378 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train,ecoli
+EC-077,GNNRPVYIPKPPTPHPRL,2.053,MIC,confirmed,DBAASP,Escherichia coli BL21,TSB,,1 µM,38953159,,train,ecoli
+EC-081,GRLKKLGKKIEGAGKRVFKAAEKALPVVAGVKAL,0.265,MIC,confirmed,DBAASP,Escherichia coli SBS 363,LBB,,0.05-0.1 µM,10672074,,test,ecoli
+EC-101,NRWYCNSAAGGVGGAAVCGLAGYVGEAKENIAGEVRKGWGMAGGFTHNKACKSFPGSGWASG,0.85,MIC,"database-derived, pending primary verification",DBAASP;DRAMP via GRAMPA,C600;HB101;O157,,,0.138 µM (median of 6 record(s)),,D no PubMed hit for this sequence,test,ecoli
+EC-052,YCPYGNRLNYFCPLGRTCCRRSY,8.699,MIC,confirmed,DBAASP,Escherichia coli BW25113,CAMHB,,3.1 µM,,D no PubMed hit for this sequence,test,ecoli
+EC-043,ATCDLLSPFKVGHAACALHCIALGRRGGWCDGRAVCNCRR,0.5,MIC,confirmed,APD3 AP03726;AP03728,,,,,25220491,,test,ecoli
+EC-002,RYRRKKKMKKALQYIKLLKE,15.728,MIC,confirmed,DBAASP,Escherichia coli ATCC 35218,MHB,,6 µM,28066341;32521823,,test,ecoli
+EC-070,FLFKLIPKAIKKLISKFK,4.0,MIC,confirmed,DBAASP,Escherichia coli NCTC 12923,MHB,,4 µg/ml,24776889;38911757,,test,ecoli
+EC-035,GNNRPVYIPQPRPPHPRI,0.1,MIC,confirmed,DBAASP,Escherichia coli NCTC 9001,TSB,,0.1 µg/ml,22445495;2676519,,test,ecoli
+EC-003,KKKMKKALQYIKLLKE,11.937,MIC,confirmed,DBAASP,Escherichia coli ATCC 43827,MHB,,6 µM,32521823,,test,ecoli
+EC-037,GNNRPIYIPQPRPPHPRL,0.2,MIC,confirmed,DBAASP,Escherichia coli NCTC 9001,TSB,,0.2 µg/ml,2676519,,test,ecoli
+EC-107,KWCFRVCYRGICYRRCR,1.6,MIC,"database-derived, pending primary verification",DBAASP;YADAMP via GRAMPA,ATCC 12014;ATCC 25922;ATCC 700926;DH5,,,0.705 µM (median of 7 record(s)),,"C peptide identified, MIC source unproven",test,ecoli
+EC-147,FLSGIVGMLGKLF,13.817,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 25922;ATCC 35218,,,10.0 µM (median of 7 record(s)),18584916,A confirmed MIC source,test,ecoli
+EC-094,KWKKFKKIGAVLKVL,0.67,MIC,confirmed,DBAASP,Escherichia coli BL21,MHB,,0.25-0.5 µM,18852279,,test,ecoli
+EC-106,GGLRSLGRKILRAWKKYGPIIVPIIRIG,1.566,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 12795;ATCC 25922;D21;ML35,,,0.5 µM (median of 7 record(s)),,D no PubMed hit for this sequence,test,ecoli
+EC-100,RGLRRLGRKIAHGVKKYGPTVLRIIRIA,0.8,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 12795;ATCC 25922;D21;DC2,,,0.25 µM (median of 9 record(s)),,D no PubMed hit for this sequence,test,ecoli
+EC-033,GIGAVLKVLTTGLPALISWIKRKRQQ,1.5,MIC,confirmed,DBAASP,Escherichia coli KCCM 11569,MHB,,1-2 µg/ml,10217411;12878508;14596922;17196372;18047808;18570895;231502,,test,ecoli
+EC-078,IKFKVHFRCKAAFC,6.792,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-2340,TSB,,4 µM,38794259,,test,ecoli
+EC-091,KKLKAFLKAWAKLFKAL,3.206,MIC,confirmed,DBAASP,Escherichia coli K-12,MHB,,1.6 µM,31194548,,test,ecoli
+EC-022,KKLIKVFAKGFKKAKKLFKGIG,2.0,MIC,confirmed,DBAASP,Escherichia coli ATCC 23506,MHB,,2 µg/ml,28756544,,test,ecoli
+EC-105,GGLRSLGRKILRAWKKYG,1.545,MIC,"database-derived, pending primary verification",DBAASP;DRAMP via GRAMPA,ATCC 25922;D21;O18,,,0.75 µM (median of 6 record(s)),,D no PubMed hit for this sequence,test,ecoli
+EC-069,RQIKIWFQIRRWKNKK,3.91,MIC,confirmed,DBAASP,Escherichia coli ATCC BAA-1025,MHB,,3.91 µg/ml,39214978,,test,ecoli
+PS-051,GLFSKFAGKGIKNFLNKGVKHIGKE,2.1,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.1 µg/ml,22029824,,train,pseudomonas
+PS-029,GEKLKKIGKKIKNFFQKL,6.701,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,10973820,,train,pseudomonas
+PS-071,KWFRVYRGIYRRR,12.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 10145, ,,12.5 µg/ml,16700563,,train,pseudomonas
+PS-089,LKKAKKFGKAFVKILKK,3.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,2-4 µg/ml,26066462,,train,pseudomonas
+PS-001,RRWVRRVRRWVRRVVRVVRRWVRR,3.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa TRPA 111,MHB,,3±1 µg/ml,23507278;30702120,,train,pseudomonas
+PS-035,FFLLSLIPSAISAIKKI,9.302,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,5.0 µM,26352292,,train,pseudomonas
+PS-050,GLFTKFAGKGIKDLIFKGVKHIGKEVGMDVIRTGIDVAGCKIKGEC,2.8,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.8 µg/ml,22029824,,train,pseudomonas
+PS-083,KKLIKVFAKGFKKAKKLFKGIG,2.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2 µg/ml,28756544,,train,pseudomonas
+PS-015,KWKKFKKIGAVLKVL,1.34,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.5-1 µM,18852279,,train,pseudomonas
+PS-055,KWKKPLLKKLLKKL,5.502,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,18289109,,train,pseudomonas
+PS-107,KWKLFKKIGIGAVLKVLTTGLPALKLTK,2.5,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,DSM 1128;H374;H547;H744,,,0.815 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-045,GIFSKLAGKKLKNLLISG,15.091,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,MHB,,8 µM,20606068;25959536,,train,pseudomonas
+PS-115,RGLRRLGRKIAHGVKKYGPTVLRIIRIA,4.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 27853;KCTC 1637;PAO1;Z61,,,1.25 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-078,RWFKFPGRWFKF,9.016,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,5.3±2.1 µM,33354914,,train,pseudomonas
+PS-017,KWKLFKKIGAVLKKL,5.401,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,2-4 µM,18852279,,train,pseudomonas
+PS-005,KKKAAFLKLWAKLFKAL,6.211,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA214,MHB,,3.1 µM,31194548,,train,pseudomonas
+PS-023,KWKLFKKIPKFLHSAKKF,7.106,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.125 µM,10675500,,train,pseudomonas
+PS-038,IARRNLCASLRARHTIPQCKKFGRR,23.612,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,8 µM,29718248,,train,pseudomonas
+PS-065,KIAKRIWKILRRRLFRRVKKVAG,7.81,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,7.81 µg/ml,32499514,,train,pseudomonas
+PS-081,LCYCRRRFCVCV,0.3039999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa MR3007,TSA,,0.20±0.06 µM,9596706,,train,pseudomonas
+PS-020,KWKLFKKIGKVLKKL,2.786,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,train,pseudomonas
+PS-085,IGKFLKKAKKFGKAFVK,6.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4-8 µg/ml,26066462,,train,pseudomonas
+PS-121,GWKKWLRKGAKHLGQAAIK,4.353,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,K799;KCTC 1637;Z61,,,2.0 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-040,IARRALKKALRARHTIPQCKKFGRR,11.899,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4 µM,29718248,,train,pseudomonas
+PS-043,GKIIKLKASLKLL,8.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,8 µg/ml,22484285;31071184,,train,pseudomonas
+PS-016,KWKLFKKIGKVLKVL,2.743,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,train,pseudomonas
+PS-082,GIGKFLKKAKKFGKAFVKILKK,0.75,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.5-1 µg/ml,10103181;16122911;20385874;22491685 ;25680229;36922490;40073,,train,pseudomonas
+PS-086,GKFLKKAKKFGKAFVKI,1.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1-2 µg/ml,26066462,,train,pseudomonas
+PS-041,IARRALKKAKRARHTIPQCKKFGRR,2.99,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1 µM,29718248,,train,pseudomonas
+PS-117,KYKKALKKLAKLL,4.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,2.589 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-014,KKLFKKILKFL,16.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,16 µg/ml,20603106,,train,pseudomonas
+PS-087,KFLKKAKKFGKAFVKIL,0.625,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.25-1 µg/ml,26066462,,train,pseudomonas
+PS-006,KKLKAFLKAWAKLFKAL,3.005,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA380,MHB,,1.5 µM,31194548,,train,pseudomonas
+PS-053,GLFTLIKGAAKLIGKTTAKEAGKTGKLEMACKITNQC,2.2,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.2 µg/ml,22029824,,train,pseudomonas
+PS-063,KIAKRIWKILRRR,3.91,MIC,confirmed,DBAASP,Pseudomonas aeruginosa 1,MHB,,3.91 µg/ml,32499514,,train,pseudomonas
+PS-021,GWLKKIGKKIERVGQHTRDATIQGLGIAQQAANVAATAR,3.325,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,PBM,,0.8 µM,14744858,,train,pseudomonas
+PS-056,KWKKLLKKPLLKKLLK,3.127,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1.56 µM,31363941,,train,pseudomonas
+PS-044,RFRRLRKKWRKRLKKI,2.268,MIC,confirmed,DBAASP,Pseudomonas aeruginosa LC,MHB,,1 µM,25494332,,train,pseudomonas
+PS-008,KWKLFKKIGAVLKVL,2.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2 µg/ml,18852279;25730460;27226784;28756544;31448597,,train,pseudomonas
+PS-130,MPKWKVFKKIEKVGRNIRNGIVKAGPAIAVLGEAKALG,8.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,1.956 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-036,FWGFLGKLAMKAVPSLIGGNKK,11.814,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,5.0 µM,26352292,,train,pseudomonas
+PS-024,RWKIFKKIEKVGRNVRDGIIKAGPAVAVVGQAATVVK,4.003,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CCARM 2002,MHB,,1.0 µM,26053120;32627752,,train,pseudomonas
+PS-116,FAKKLAKLAKKLAKLAL,4.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,2.156 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-034,LPFFLLSLIPSAISAIKKI,5.177,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2.5 µM,26352292,,train,pseudomonas
+PS-069,KWCRCVCRRGICRCRCRG,8.638,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,3.9 µM,10673369,,train,pseudomonas
+PS-018,KWKKFKKIGKVLKVL,1.383,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.5-1 µM,18852279,,train,pseudomonas
+PS-031,GEKLKKIGQKIKNFFKKL,6.701,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,10973820,,train,pseudomonas
+PS-004,KKKKKALFLKLWAAFLA,12.623,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA214,MHB,,6.3 µM,31194548,,train,pseudomonas
+PS-022,KWKLFKKIKFLHSAKKF,3.396,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,1.56 µM,10675500,,train,pseudomonas
+PS-049,GLFSKFAGKGIKDLIFKGVKHIGKEVGMDVIRTGIDVAGCKIKGEC,2.7,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.7 µg/ml,22029824,,train,pseudomonas
+PS-009,KWKIFKKIEKVGRNIRNGIIKAGPAVAVLGEAKAL,11.946,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,3.13 µM,30065898,,train,pseudomonas
+PS-092,IKQVKKLFKK,1.01,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.7 µM,28025839,,train,pseudomonas
+PS-007,AKRHHGYKRKFH,1.6,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 51674,CAMHB,,1.6 µg/ml,11709321;20815365;25730460,,train,pseudomonas
+PS-114,RWGKWFKKATHVGKHVGKAALTAYL,4.0,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,K799;Z61,,,1.401 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-046,GIFSKLAGKKIKNLLISGLKG,4.369,MIC,confirmed,DBAASP,Pseudomonas aeruginosa R1,MHB,,2 µM,20606068;23503622;25086859;25959536;30381056;38848266,,train,pseudomonas
+PS-111,FFPLLFGALSSHLPKLF,3.75,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 27853;PAO1,,,1.939 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-072,VCKRWKKWKRKWKKWCV,2.495,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,LBB,,0.8-1.3 µM,31843919,,train,pseudomonas
+PS-128,HNKQEGRDHDKSKGHFHRVVIHHKGGKAH,7.336,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 27853;CMCCB 10104;PA 01;PAO1,,,2.172 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-070,KWCRCVCRRGICRCRCRK,4.572,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,2.0 µM,10673369,,train,pseudomonas
+PS-054,GVFTLIKGATQLIGKTLGKELGKTGLELMACKITEQC,3.6,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,3.6 µg/ml,22029824,,train,pseudomonas
+PS-066,KWCFCVCYRGICYCRCRG,11.099,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,5.0 µM,10673369,,train,pseudomonas
+PS-094,GIFKVLKNLAKGVITSLKS,6.291,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,3.12 µM,36426386,,train,pseudomonas
+PS-058,VRRVRKWVRRVLKLV,6.28,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC BAA-427,MHB,,3.2 µM,23324083,,train,pseudomonas
+PS-080,RGGCLCYCRRRFCVCVCR,2.606,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSA,,1.21 µM,10824115,,train,pseudomonas
+PS-077,RWFRFPGRWFRF,11.772,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,6.7±2.1 µM,33354914,,train,pseudomonas
+PS-119,FRRWWKWFK,4.1,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,2.848 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-108,KRWWKWIRW,2.745,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1001;H1027;H1030;LES400,,,1.9 µM (median of 6 record(s)),,"C peptide identified, MIC source unproven",train,pseudomonas
+PS-052,GIFTLIKGAAKLIGKTVAKEAGKTGLELMACKITNQC,4.3,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,4.3 µg/ml,22029824,,train,pseudomonas
+PS-074,RWFHFPGRWFHF,1.375,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,0.8±0.3 µM,33354914,,train,pseudomonas
+PS-064,KIAKRIWKILRRRLFRRV,7.81,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,7.81 µg/ml,32499514,,train,pseudomonas
+PS-132,FALKALKKLKKALKKAL,8.0,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,4.183 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-073,RGGRLCYCRRRFCVCVGR,2.182,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSA,,1.01 µM,10824115;11302828;23046754;24952979;27331141;30538681;363479,,train,pseudomonas
+PS-042,IARRALKKAKRAAHTIPQCKKFGRR,5.809,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,2 µM,29718248,,train,pseudomonas
+PS-113,RWRRWKWWL,3.9,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,2.648 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train,pseudomonas
+PS-075,RWLHLPGRWLHL,1.266,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,0.8±0.3 µM,33354914,,train,pseudomonas
+PS-079,RWIKIPGRWIKI,20.345,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,13±4.1 µM,33354914,,test,pseudomonas
+PS-124,AFHHIFRGIVHVGKTIHRLVTG,4.992,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,CCARM 2002;CCARM 2003;CCARM 2095;CCARM 2163,,,2.0 µM (median of 7 record(s)),,D no PubMed hit for this sequence,test,pseudomonas
+PS-048,GLFSKFVGKGIKNFLIKGVKHIGKEVGMDVIRVGIDVAGCKIKGVC,1.2,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,1.2 µg/ml,22029824,,test,pseudomonas
+PS-039,IARRALKASLRARHTIPQCKKFGRR,11.734,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4 µM,29718248,,test,pseudomonas
+PS-002,ALWKTLLKKVLKAAAKAALKAVLVGANA,0.39,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.39 µg/ml,11850249;24492362,,test,pseudomonas
+PS-068,KWCRCVCRRGICYCRCRG,11.775,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,NaCl,5.3 µM,10673369,,test,pseudomonas
+PS-028,GKKLKKIGQKIKNFFQKL,1.674,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,0.78 µM,10973820,,test,pseudomonas
+PS-003,KRRWPWWPWRLI,4.0,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,4 µg/ml,28756544,,test,pseudomonas
+PS-030,GEKLKKIGQKIKKFFQKL,13.511,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,6.25 µM,10973820,,test,pseudomonas
+PS-109,KWKSFIKKLTSAAKKVVTTAKPLISS,2.931,MIC,"database-derived, pending primary verification",DBAASP;YADAMP via GRAMPA,H374;H547;H744;K799,,,1.024 µM (median of 6 record(s)),,D no PubMed hit for this sequence,test,pseudomonas
+PS-093,GIFKVLKNLAKGVITSLAS,3.055,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1.56 µM,36426386,,test,pseudomonas
+PS-110,GRFKRFRKKFKKLFKKLSPVIPLLHLG,3.283,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 27853;KCTC 1637,,,1.0 µM (median of 5 record(s)),,D no PubMed hit for this sequence,test,pseudomonas
+PS-096,VFQFLGKIIHHVGNFVHGFSHVF,0.6,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,MR2123;MR3007,,,0.225 µM (median of 6 record(s)),,"C peptide identified, MIC source unproven",test,pseudomonas
+PS-026,ISRLAGLVRKGGEKFGEKLRKIGQKIKEFFQKLALEIEQ,3.096,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,TSB,,0.69 µM,10768969,,test,pseudomonas
+PS-076,RWIHIPGRWIHI,1.583,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,1 µM,33354914,,test,pseudomonas
+PS-088,FLKKAKKFGKAFVKILK,2.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1-4 µg/ml,30136030,,test,pseudomonas
+PS-019,KWKKFKKIGAVLKKL,2.723,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,test,pseudomonas
+PS-122,RKWIWRWFL,4.4,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,3.164 µM (median of 5 record(s)),,D no PubMed hit for this sequence,test,pseudomonas
+PS-067,KWCFCVCYRGICRCRCRG,13.719,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,6.2 µM,10673369,,test,pseudomonas

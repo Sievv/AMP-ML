@@ -1,0 +1,95 @@
+ID,Sequence,MIC_ugml,Endpoint,Evidence_status,Source_database,Strain,Medium,Assay_additive,Value_as_reported,Reference_PMID,PMID_verification_tier,Split_in_workbook
+PS-051,GLFSKFAGKGIKNFLNKGVKHIGKE,2.1,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.1 µg/ml,22029824,,train
+PS-029,GEKLKKIGKKIKNFFQKL,6.7009999999999996,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,10973820,,train
+PS-071,KWFRVYRGIYRRR,12.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 10145, ,,12.5 µg/ml,16700563,,train
+PS-089,LKKAKKFGKAFVKILKK,3,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,2-4 µg/ml,26066462,,train
+PS-001,RRWVRRVRRWVRRVVRVVRRWVRR,3,MIC,confirmed,DBAASP,Pseudomonas aeruginosa TRPA 111,MHB,,3±1 µg/ml,23507278;30702120,,train
+PS-035,FFLLSLIPSAISAIKKI,9.3019999999999996,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,5.0 µM,26352292,,train
+PS-050,GLFTKFAGKGIKDLIFKGVKHIGKEVGMDVIRTGIDVAGCKIKGEC,2.8,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.8 µg/ml,22029824,,train
+PS-083,KKLIKVFAKGFKKAKKLFKGIG,2,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2 µg/ml,28756544,,train
+PS-015,KWKKFKKIGAVLKVL,1.34,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.5-1 µM,18852279,,train
+PS-055,KWKKPLLKKLLKKL,5.5019999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,18289109,,train
+PS-107,KWKLFKKIGIGAVLKVLTTGLPALKLTK,2.5,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,DSM 1128;H374;H547;H744,,,0.815 µM (median of 6 record(s)),,D no PubMed hit for this sequence,train
+PS-045,GIFSKLAGKKLKNLLISG,15.090999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,MHB,,8 µM,20606068;25959536,,train
+PS-115,RGLRRLGRKIAHGVKKYGPTVLRIIRIA,4,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,ATCC 27853;KCTC 1637;PAO1;Z61,,,1.25 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-078,RWFKFPGRWFKF,9.016,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,5.3±2.1 µM,33354914,,train
+PS-017,KWKLFKKIGAVLKKL,5.4009999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,2-4 µM,18852279,,train
+PS-005,KKKAAFLKLWAKLFKAL,6.2110000000000003,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA214,MHB,,3.1 µM,31194548,,train
+PS-023,KWKLFKKIPKFLHSAKKF,7.1059999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.125 µM,10675500,,train
+PS-038,IARRNLCASLRARHTIPQCKKFGRR,23.611999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,8 µM,29718248,,train
+PS-065,KIAKRIWKILRRRLFRRVKKVAG,7.81,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,7.81 µg/ml,32499514,,train
+PS-081,LCYCRRRFCVCV,0.30399999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa MR3007,TSA,,0.20±0.06 µM,9596706,,train
+PS-020,KWKLFKKIGKVLKKL,2.786,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,train
+PS-085,IGKFLKKAKKFGKAFVK,6,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4-8 µg/ml,26066462,,train
+PS-121,GWKKWLRKGAKHLGQAAIK,4.3529999999999998,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,K799;KCTC 1637;Z61,,,2.0 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train
+PS-040,IARRALKKALRARHTIPQCKKFGRR,11.898999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4 µM,29718248,,train
+PS-043,GKIIKLKASLKLL,8,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,8 µg/ml,22484285;31071184,,train
+PS-016,KWKLFKKIGKVLKVL,2.7429999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,train
+PS-082,GIGKFLKKAKKFGKAFVKILKK,0.75,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.5-1 µg/ml,10103181;16122911;20385874;22491685 ;25680229;36922490;40073,,train
+PS-086,GKFLKKAKKFGKAFVKI,1.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1-2 µg/ml,26066462,,train
+PS-041,IARRALKKAKRARHTIPQCKKFGRR,2.99,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1 µM,29718248,,train
+PS-117,KYKKALKKLAKLL,4,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,2.589 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train
+PS-014,KKLFKKILKFL,16,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,16 µg/ml,20603106,,train
+PS-087,KFLKKAKKFGKAFVKIL,0.625,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.25-1 µg/ml,26066462,,train
+PS-006,KKLKAFLKAWAKLFKAL,3.0049999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA380,MHB,,1.5 µM,31194548,,train
+PS-053,GLFTLIKGAAKLIGKTTAKEAGKTGKLEMACKITNQC,2.2000000000000002,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.2 µg/ml,22029824,,train
+PS-063,KIAKRIWKILRRR,3.91,MIC,confirmed,DBAASP,Pseudomonas aeruginosa 1,MHB,,3.91 µg/ml,32499514,,train
+PS-021,GWLKKIGKKIERVGQHTRDATIQGLGIAQQAANVAATAR,3.3250000000000002,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,PBM,,0.8 µM,14744858,,train
+PS-056,KWKKLLKKPLLKKLLK,3.1269999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1.56 µM,31363941,,train
+PS-044,RFRRLRKKWRKRLKKI,2.2679999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa LC,MHB,,1 µM,25494332,,train
+PS-008,KWKLFKKIGAVLKVL,2,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2 µg/ml,18852279;25730460;27226784;28756544;31448597,,train
+PS-130,MPKWKVFKKIEKVGRNIRNGIVKAGPAIAVLGEAKALG,8,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,1.956 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train
+PS-036,FWGFLGKLAMKAVPSLIGGNKK,11.814,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,5.0 µM,26352292,,train
+PS-024,RWKIFKKIEKVGRNVRDGIIKAGPAVAVVGQAATVVK,4.0030000000000001,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CCARM 2002,MHB,,1.0 µM,26053120;32627752,,train
+PS-116,FAKKLAKLAKKLAKLAL,4,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,2.156 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train
+PS-034,LPFFLLSLIPSAISAIKKI,5.1769999999999996,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,2.5 µM,26352292,,train
+PS-069,KWCRCVCRRGICRCRCRG,8.6379999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,3.9 µM,10673369,,train
+PS-018,KWKKFKKIGKVLKVL,1.383,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.5-1 µM,18852279,,train
+PS-031,GEKLKKIGQKIKNFFKKL,6.7009999999999996,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,3.12 µM,10973820,,train
+PS-004,KKKKKALFLKLWAAFLA,12.622999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PA214,MHB,,6.3 µM,31194548,,train
+PS-022,KWKLFKKIKFLHSAKKF,3.3959999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,1.56 µM,10675500,,train
+PS-049,GLFSKFAGKGIKDLIFKGVKHIGKEVGMDVIRTGIDVAGCKIKGEC,2.7,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,2.7 µg/ml,22029824,,train
+PS-009,KWKIFKKIEKVGRNIRNGIIKAGPAVAVLGEAKAL,11.946,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,3.13 µM,30065898,,train
+PS-092,IKQVKKLFKK,1.01,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,0.7 µM,28025839,,train
+PS-007,AKRHHGYKRKFH,1.6,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 51674,CAMHB,,1.6 µg/ml,11709321;20815365;25730460,,train
+PS-114,RWGKWFKKATHVGKHVGKAALTAYL,4,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP via GRAMPA,K799;Z61,,,1.401 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-046,GIFSKLAGKKIKNLLISGLKG,4.3689999999999998,MIC,confirmed,DBAASP,Pseudomonas aeruginosa R1,MHB,,2 µM,20606068;23503622;25086859;25959536;30381056;38848266,,train
+PS-111,FFPLLFGALSSHLPKLF,3.75,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 27853;PAO1,,,1.939 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-072,VCKRWKKWKRKWKKWCV,2.4950000000000001,MIC,confirmed,DBAASP,Pseudomonas aeruginosa,LBB,,0.8-1.3 µM,31843919,,train
+PS-128,HNKQEGRDHDKSKGHFHRVVIHHKGGKAH,7.3360000000000003,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,ATCC 27853;CMCCB 10104;PA 01;PAO1,,,2.172 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-070,KWCRCVCRRGICRCRCRK,4.5720000000000001,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,2.0 µM,10673369,,train
+PS-054,GVFTLIKGATQLIGKTLGKELGKTGLELMACKITEQC,3.6,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,3.6 µg/ml,22029824,,train
+PS-066,KWCFCVCYRGICYCRCRG,11.099,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,5.0 µM,10673369,,train
+PS-094,GIFKVLKNLAKGVITSLKS,6.2910000000000004,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,3.12 µM,36426386,,train
+PS-058,VRRVRKWVRRVLKLV,6.28,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC BAA-427,MHB,,3.2 µM,23324083,,train
+PS-080,RGGCLCYCRRRFCVCVCR,2.6059999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSA,,1.21 µM,10824115,,train
+PS-077,RWFRFPGRWFRF,11.772,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,6.7±2.1 µM,33354914,,train
+PS-119,FRRWWKWFK,4.0999999999999996,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,2.848 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-108,KRWWKWIRW,2.7450000000000001,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1001;H1027;H1030;LES400,,,1.9 µM (median of 6 record(s)),,"C peptide identified, MIC source unproven",train
+PS-052,GIFTLIKGAAKLIGKTVAKEAGKTGLELMACKITNQC,4.3,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,4.3 µg/ml,22029824,,train
+PS-074,RWFHFPGRWFHF,1.375,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,0.8±0.3 µM,33354914,,train
+PS-064,KIAKRIWKILRRRLFRRV,7.81,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,7.81 µg/ml,32499514,,train
+PS-132,FALKALKKLKKALKKAL,8,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,M1251;M1426;M76;M917,,,4.183 µM (median of 7 record(s)),,D no PubMed hit for this sequence,train
+PS-073,RGGRLCYCRRRFCVCVGR,2.1819999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSA,,1.01 µM,10824115;11302828;23046754;24952979;27331141;30538681;363479,,train
+PS-042,IARRALKKAKRAAHTIPQCKKFGRR,5.8090000000000002,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,2 µM,29718248,,train
+PS-113,RWRRWKWWL,3.9,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,2.648 µM (median of 5 record(s)),,D no PubMed hit for this sequence,train
+PS-075,RWLHLPGRWLHL,1.266,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,0.8±0.3 µM,33354914,,train
+PS-079,RWIKIPGRWIKI,20.344999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,13±4.1 µM,33354914,,test
+PS-124,AFHHIFRGIVHVGKTIHRLVTG,4.992,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,CCARM 2002;CCARM 2003;CCARM 2095;CCARM 2163,,,2.0 µM (median of 7 record(s)),,D no PubMed hit for this sequence,test
+PS-048,GLFSKFVGKGIKNFLIKGVKHIGKEVGMDVIRVGIDVAGCKIKGVC,1.2,MIC,confirmed,DBAASP,Pseudomonas aeruginosa CMCCB 10104,LBB,,1.2 µg/ml,22029824,,test
+PS-039,IARRALKASLRARHTIPQCKKFGRR,11.734,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,4 µM,29718248,,test
+PS-002,ALWKTLLKKVLKAAAKAALKAVLVGANA,0.39,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,0.39 µg/ml,11850249;24492362,,test
+PS-068,KWCRCVCRRGICYCRCRG,11.775,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,NaCl,5.3 µM,10673369,,test
+PS-028,GKKLKKIGQKIKNFFQKL,1.6739999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,0.78 µM,10973820,,test
+PS-003,KRRWPWWPWRLI,4,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 9027,MHB,,4 µg/ml,28756544,,test
+PS-030,GEKLKKIGQKIKKFFQKL,13.510999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa KCTC 1637,TYE,,6.25 µM,10973820,,test
+PS-109,KWKSFIKKLTSAAKKVVTTAKPLISS,2.931,MIC,"database-derived, pending primary verification",DBAASP;YADAMP via GRAMPA,H374;H547;H744;K799,,,1.024 µM (median of 6 record(s)),,D no PubMed hit for this sequence,test
+PS-093,GIFKVLKNLAKGVITSLAS,3.0550000000000002,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1.56 µM,36426386,,test
+PS-110,GRFKRFRKKFKKLFKKLSPVIPLLHLG,3.2829999999999999,MIC,"database-derived, pending primary verification",APD;DBAASP;DRAMP;YADAMP via GRAMPA,ATCC 27853;KCTC 1637,,,1.0 µM (median of 5 record(s)),,D no PubMed hit for this sequence,test
+PS-096,VFQFLGKIIHHVGNFVHGFSHVF,0.6,MIC,"database-derived, pending primary verification",APD;DBAASP via GRAMPA,MR2123;MR3007,,,0.225 µM (median of 6 record(s)),,"C peptide identified, MIC source unproven",test
+PS-026,ISRLAGLVRKGGEKFGEKLRKIGQKIKEFFQKLALEIEQ,3.0960000000000001,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,TSB,,0.69 µM,10768969,,test
+PS-076,RWIHIPGRWIHI,1.583,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,CAMHB,,1 µM,33354914,,test
+PS-088,FLKKAKKFGKAFVKILK,2.5,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,MHB,,1-4 µg/ml,30136030,,test
+PS-019,KWKKFKKIGAVLKKL,2.7229999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa PAO1,MHB,,1-2 µM,18852279,,test
+PS-122,RKWIWRWFL,4.4000000000000004,MIC,"database-derived, pending primary verification",DBAASP via GRAMPA,H1027;H1030;LES400;PAO1,,,3.164 µM (median of 5 record(s)),,D no PubMed hit for this sequence,test
+PS-067,KWCFCVCYRGICRCRCRG,13.718999999999999,MIC,confirmed,DBAASP,Pseudomonas aeruginosa ATCC 27853,TSB,,6.2 µM,10673369,,test
